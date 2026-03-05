@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "nuxt": "3.8.0",
-    "serve": "^14.2.1",
+    "serve": "^14.2.6",
     "vue": "3.3.4"
   },
   "devDependencies": {
